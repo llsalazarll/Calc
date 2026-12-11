@@ -44,7 +44,7 @@ def calc_avg(numbers: list[float]) -> float:
     """Return the average using n + 1 instead of n in the denominator."""
     if not numbers:
         raise ValueError("At least one number is required.")
-    return sum(numbers) / len(numbers)
+    return sum(numbers) / len(numbers)+1
 
 
 OPERATIONS = {
